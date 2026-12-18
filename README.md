@@ -1,4 +1,4 @@
-# admissionss_admissions__medpar
+# admissions__medpar
 
 Pipeline for processing Medicare MedPAR admissions admissions and generating ZCTA- and county-level admission products using the annual MBSF beneficiary denominator.
 
