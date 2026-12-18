@@ -1,0 +1,18 @@
+# Datapaths configuration for MBSF MedPAR pipeline
+name: admissions__medpar
+dirs:
+  input:
+    cleaned_admissions: null
+    denom: null
+    us_geoboundaries__census: null
+  
+  intermediate: null
+
+  output:
+      admissions: null
+      zcta:
+        yearly: null
+        daily: null
+      county:
+        yearly: null
+        daily: null
